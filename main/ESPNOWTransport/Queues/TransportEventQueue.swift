@@ -1,0 +1,1 @@
+typealias TransportEventQueue = PacketQueue<TransportEvent>
